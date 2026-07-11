@@ -1,0 +1,37 @@
+#red{
+    color:red;
+}
+#blue{
+    color:blue;
+}
+#orange{
+    color:orange;
+}
+#green{
+    color:green;
+}
+#yellow{
+    color:rgb(255, 221, 0);
+}
+#black{
+    color:black;
+}
+#brown{
+    color:brown;
+}
+#pink{
+    color:pink;
+}
+#purple{
+    color:purple;
+}
+#white{
+    color:grey;
+}
+.color-title{
+    font-weight: normal;
+}
+img{
+    height:200px;
+    width:200px;
+}
